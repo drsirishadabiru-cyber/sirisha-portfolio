@@ -1,0 +1,26 @@
+site_name: Dr. Sirisha Dabiru | Portfolio
+site_author: Dr. Sirisha Dabiru
+site_description: Technical Writing and AI Innovation Portfolio
+
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: teal
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - About Me: about.md
+  - Writing Portfolio: writing-samples.md
+  - AI Innovation: ai-innovation.md
+  - Certifications: certifications.md
+  - Docs-as-Code: docs-as-code.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
